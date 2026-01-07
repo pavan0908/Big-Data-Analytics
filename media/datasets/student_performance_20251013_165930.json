@@ -1,0 +1,142 @@
+[
+    {
+        "Student_ID": 1,
+        "Hours_Studied_Per_Week": 5,
+        "Attendance_Rate": 68,
+        "Parental_Education_Level": "High School",
+        "Final_Grade": 58
+    },
+    {
+        "Student_ID": 2,
+        "Hours_Studied_Per_Week": 15,
+        "Attendance_Rate": 88,
+        "Parental_Education_Level": "Bachelor's",
+        "Final_Grade": 74
+    },
+    {
+        "Student_ID": 3,
+        "Hours_Studied_Per_Week": 10,
+        "Attendance_Rate": 72,
+        "Parental_Education_Level": "Some College",
+        "Final_Grade": 67
+    },
+    {
+        "Student_ID": 4,
+        "Hours_Studied_Per_Week": 2,
+        "Attendance_Rate": 55,
+        "Parental_Education_Level": "High School",
+        "Final_Grade": 45
+    },
+    {
+        "Student_ID": 5,
+        "Hours_Studied_Per_Week": 20,
+        "Attendance_Rate": 95,
+        "Parental_Education_Level": "Master's",
+        "Final_Grade": 90
+    },
+    {
+        "Student_ID": 6,
+        "Hours_Studied_Per_Week": 12,
+        "Attendance_Rate": 80,
+        "Parental_Education_Level": "Bachelor's",
+        "Final_Grade": 78
+    },
+    {
+        "Student_ID": 7,
+        "Hours_Studied_Per_Week": 8,
+        "Attendance_Rate": 70,
+        "Parental_Education_Level": "Some College",
+        "Final_Grade": 64
+    },
+    {
+        "Student_ID": 8,
+        "Hours_Studied_Per_Week": 18,
+        "Attendance_Rate": 92,
+        "Parental_Education_Level": "Master's",
+        "Final_Grade": 88
+    },
+    {
+        "Student_ID": 9,
+        "Hours_Studied_Per_Week": 3,
+        "Attendance_Rate": 60,
+        "Parental_Education_Level": "High School",
+        "Final_Grade": 50
+    },
+    {
+        "Student_ID": 10,
+        "Hours_Studied_Per_Week": 16,
+        "Attendance_Rate": 90,
+        "Parental_Education_Level": "Bachelor's",
+        "Final_Grade": 82
+    },
+    {
+        "Student_ID": 11,
+        "Hours_Studied_Per_Week": 9,
+        "Attendance_Rate": 78,
+        "Parental_Education_Level": "Some College",
+        "Final_Grade": 70
+    },
+    {
+        "Student_ID": 12,
+        "Hours_Studied_Per_Week": 4,
+        "Attendance_Rate": 65,
+        "Parental_Education_Level": "High School",
+        "Final_Grade": 55
+    },
+    {
+        "Student_ID": 13,
+        "Hours_Studied_Per_Week": 14,
+        "Attendance_Rate": 85,
+        "Parental_Education_Level": "Bachelor's",
+        "Final_Grade": 76
+    },
+    {
+        "Student_ID": 14,
+        "Hours_Studied_Per_Week": 6,
+        "Attendance_Rate": 68,
+        "Parental_Education_Level": "Some College",
+        "Final_Grade": 60
+    },
+    {
+        "Student_ID": 15,
+        "Hours_Studied_Per_Week": 22,
+        "Attendance_Rate": 97,
+        "Parental_Education_Level": "PhD",
+        "Final_Grade": 95
+    },
+    {
+        "Student_ID": 16,
+        "Hours_Studied_Per_Week": 11,
+        "Attendance_Rate": 82,
+        "Parental_Education_Level": "Bachelor's",
+        "Final_Grade": 73
+    },
+    {
+        "Student_ID": 17,
+        "Hours_Studied_Per_Week": 7,
+        "Attendance_Rate": 75,
+        "Parental_Education_Level": "High School",
+        "Final_Grade": 62
+    },
+    {
+        "Student_ID": 18,
+        "Hours_Studied_Per_Week": 19,
+        "Attendance_Rate": 94,
+        "Parental_Education_Level": "Master's",
+        "Final_Grade": 89
+    },
+    {
+        "Student_ID": 19,
+        "Hours_Studied_Per_Week": 13,
+        "Attendance_Rate": 84,
+        "Parental_Education_Level": "Bachelor's",
+        "Final_Grade": 77
+    },
+    {
+        "Student_ID": 20,
+        "Hours_Studied_Per_Week": 1,
+        "Attendance_Rate": 50,
+        "Parental_Education_Level": "High School",
+        "Final_Grade": 40
+    }
+]
